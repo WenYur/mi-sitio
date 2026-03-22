@@ -2063,6 +2063,7 @@ var cnames_active = {
   "mirrors": "llxlr.github.io/mirrors",
   "miru": "miru-project.github.io/docs",
   "mis101bird": "mis101bird.github.io", // noCF? (don´t add this in a new PR)
+  "mi-sitio-web": "mi-sitio.github.io/mi-sitio-web",
   "mission-control": "capevace.github.io/mission-control",
   "miteshtagadiya": "miteshtagadiya.github.io/miteshtagadiya",
   "mithril": "mithriljs.github.io/docs",
